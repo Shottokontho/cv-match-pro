@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+Tailored_CV.md
+Cover_Letter.txt
+.env
